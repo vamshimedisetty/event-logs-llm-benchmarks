@@ -587,6 +587,10 @@ Tiers 3 and 4 called `get_category_revenue_and_funnel('electronics')` → **$171
 **You need:** any Spark 3.5 + Delta Lake environment (the reference runs use a hosted notebook
 workspace) and an API key for an OpenAI-compatible LLM endpoint.
 
+```bash
+pip install -r requirements.txt
+```
+
 1. **Data:** download `2019-Oct.csv` from [Kaggle](https://www.kaggle.com/datasets/mkechinov/ecommerce-behavior-data-from-multi-category-store) and gzip it
 2. **Point notebook 01 at it** (the reference path is `/Volumes/workspace/default/raw_events/`; change it to your storage)
 3. **Run in order:**
@@ -609,6 +613,7 @@ Notebook outputs are committed on purpose, so **every number in this README can 
 .
 ├── README.md                              ← you are here
 ├── Analytics_Data_Modeling_for_AI_Agents.md  ← research-paper write-up
+├── requirements.txt                       open-source dependencies
 ├── notebooks/
 │   ├── 01_bronze_ingestion.ipynb          🥉 CSV → Delta, raw-data audit
 │   ├── 02_silver_sessionization.ipynb     🥈 sessions, bots, funnel outcomes
