@@ -1,6 +1,6 @@
 <div align="center">
 
-# Analytics Engineering for AI: Data Modeling as the Grounding Layer for LLM Agents over Behavioral Event Data
+# Analytics Data Modeling for AI Agents: Grounding LLMs in Behavioral Event Data
 
 **Vamshi Medisetty**<br/>
 *Microsoft, Redmond, WA, USA*
